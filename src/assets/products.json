@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "title": "iPhone 15 Pro",
+    "price": 1299,
+    "category": "electronics",
+    "description": "Latest Apple iPhone with A17 Pro chip and advanced camera system.",
+    "image": "https://via.placeholder.com/300?text=iPhone+15+Pro"
+  },
+  {
+    "id": 2,
+    "title": "Samsung Galaxy S24",
+    "price": 1199,
+    "category": "electronics",
+    "description": "Flagship Android smartphone with high-resolution AMOLED display.",
+    "image": "https://via.placeholder.com/300?text=Galaxy+S24"
+  },
+  {
+    "id": 3,
+    "title": "Sony WH-1000XM5 Headphones",
+    "price": 399,
+    "category": "electronics",
+    "description": "Industry-leading noise canceling wireless headphones.",
+    "image": "https://via.placeholder.com/300?text=Sony+Headphones"
+  },
+  {
+    "id": 4,
+    "title": "Apple MacBook Air M3",
+    "price": 1499,
+    "category": "electronics",
+    "description": "Lightweight laptop powered by Apple M3 chip.",
+    "image": "https://via.placeholder.com/300?text=MacBook+Air"
+  },
+  {
+    "id": 5,
+    "title": "Dell XPS 13",
+    "price": 1399,
+    "category": "electronics",
+    "description": "Premium ultrabook with InfinityEdge display.",
+    "image": "https://via.placeholder.com/300?text=Dell+XPS+13"
+  },
+  {
+    "id": 6,
+    "title": "Nike Air Max 270",
+    "price": 199,
+    "category": "fashion",
+    "description": "Comfortable and stylish everyday sneakers.",
+    "image": "https://via.placeholder.com/300?text=Nike+Air+Max"
+  },
+  {
+    "id": 7,
+    "title": "Adidas Running T-Shirt",
+    "price": 45,
+    "category": "fashion",
+    "description": "Breathable performance t-shirt for workouts.",
+    "image": "https://via.placeholder.com/300?text=Adidas+Tshirt"
+  },
+  {
+    "id": 8,
+    "title": "Levi's Slim Fit Jeans",
+    "price": 89,
+    "category": "fashion",
+    "description": "Classic slim fit denim jeans.",
+    "image": "https://via.placeholder.com/300?text=Levis+Jeans"
+  },
+  {
+    "id": 9,
+    "title": "Casual Men's Jacket",
+    "price": 129,
+    "category": "fashion",
+    "description": "Warm and stylish winter jacket.",
+    "image": "https://via.placeholder.com/300?text=Mens+Jacket"
+  },
+  {
+    "id": 10,
+    "title": "Women's Handbag",
+    "price": 159,
+    "category": "fashion",
+    "description": "Elegant leather handbag for daily use.",
+    "image": "https://via.placeholder.com/300?text=Handbag"
+  },
+  {
+    "id": 11,
+    "title": "Wooden Study Table",
+    "price": 350,
+    "category": "home",
+    "description": "Modern wooden study table with storage drawers.",
+    "image": "https://via.placeholder.com/300?text=Study+Table"
+  },
+  {
+    "id": 12,
+    "title": "Ergonomic Office Chair",
+    "price": 299,
+    "category": "home",
+    "description": "Comfortable office chair with lumbar support.",
+    "image": "https://via.placeholder.com/300?text=Office+Chair"
+  },
+  {
+    "id": 13,
+    "title": "LED Smart TV 55\"",
+    "price": 799,
+    "category": "electronics",
+    "description": "4K Ultra HD Smart TV with built-in streaming apps.",
+    "image": "https://via.placeholder.com/300?text=Smart+TV"
+  },
+  {
+    "id": 14,
+    "title": "Kitchen Mixer Grinder",
+    "price": 149,
+    "category": "home",
+    "description": "Multi-purpose kitchen mixer with 5-speed control.",
+    "image": "https://via.placeholder.com/300?text=Mixer+Grinder"
+  },
+  {
+    "id": 15,
+    "title": "Microwave Oven 28L",
+    "price": 199,
+    "category": "home",
+    "description": "Convection microwave oven with auto-cook menus.",
+    "image": "https://via.placeholder.com/300?text=Microwave"
+  },
+  {
+    "id": 16,
+    "title": "Gaming Mouse RGB",
+    "price": 59,
+    "category": "electronics",
+    "description": "High precision gaming mouse with RGB lighting.",
+    "image": "https://via.placeholder.com/300?text=Gaming+Mouse"
+  },
+  {
+    "id": 17,
+    "title": "Mechanical Keyboard",
+    "price": 129,
+    "category": "electronics",
+    "description": "RGB mechanical keyboard with blue switches.",
+    "image": "https://via.placeholder.com/300?text=Keyboard"
+  },
+  {
+    "id": 18,
+    "title": "Running Shorts",
+    "price": 35,
+    "category": "fashion",
+    "description": "Lightweight and breathable running shorts.",
+    "image": "https://via.placeholder.com/300?text=Running+Shorts"
+  },
+  {
+    "id": 19,
+    "title": "Queen Size Bed Frame",
+    "price": 499,
+    "category": "home",
+    "description": "Durable wooden queen size bed frame.",
+    "image": "https://via.placeholder.com/300?text=Bed+Frame"
+  },
+  {
+    "id": 20,
+    "title": "Bluetooth Speaker",
+    "price": 99,
+    "category": "electronics",
+    "description": "Portable waterproof Bluetooth speaker.",
+    "image": "https://via.placeholder.com/300?text=Speaker"
+  }
+]

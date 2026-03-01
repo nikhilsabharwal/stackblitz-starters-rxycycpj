@@ -1,0 +1,91 @@
+<!-- 🔎 Search + Filter Section -->
+<div class="filters">
+
+  <!-- Search -->
+  <input
+    type="text"
+    placeholder="Search products..."
+    [value]="searchTerm()"
+    (input)="searchTerm.set($any($event.target).value)"
+  />
+
+  <!-- Category -->
+  <select
+    [value]="selectedCategory()"
+    (change)="selectedCategory.set($any($event.target).value)"
+  >
+    @for (cat of categories(); track cat) {
+      <option [value]="cat">
+        {{ cat | titlecase }}
+      </option>
+    }
+  </select>
+
+  <!-- Sort -->
+  <select
+    [value]="sortOption()"
+    (change)="sortOption.set($any($event.target).value)"
+  >
+    <option value="default">Sort By</option>
+    <option value="price-low">Price: Low → High</option>
+    <option value="price-high">Price: High → Low</option>
+    <option value="name-asc">Name: A → Z</option>
+  </select>
+
+  <!-- Price Range -->
+  <input
+    type="number"
+    placeholder="Min Price"
+    (input)="minPrice.set($any($event.target).valueAsNumber || null)"
+  />
+
+  <input
+    type="number"
+    placeholder="Max Price"
+    (input)="maxPrice.set($any($event.target).valueAsNumber || null)"
+  />
+
+  <!-- Product Count -->
+  <span class="count">
+    Showing {{ productCount() }} products
+  </span>
+
+  <!-- Clear Filters -->
+  <button (click)="clearFilters()">
+    Clear
+  </button>
+
+</div>
+
+
+<!-- 🌀 Loading -->
+@if (isLoading()) {
+
+  <app-spinner />
+
+} @else if (productCount() === 0) {
+
+  <app-empty-state
+    title="No Products Found"
+    message="Try adjusting your filters."
+    buttonText="Clear Filters"
+    (click)="clearFilters()">
+  </app-empty-state>
+
+} @else {
+
+  <!-- 🛍 Product Grid -->
+  <div class="grid">
+    @for (product of filteredProducts(); track product.id) {
+
+      <div class="product-item">
+        <app-productcard
+          [product]="product"
+          (add)="addToCart(product)">
+        </app-productcard>
+      </div>
+
+    }
+  </div>
+
+}

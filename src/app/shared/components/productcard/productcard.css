@@ -1,0 +1,15 @@
+.filters {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+input, select {
+  padding: 6px 10px;
+}
+
+.count {
+  margin-left: auto;
+  font-weight: 500;
+}

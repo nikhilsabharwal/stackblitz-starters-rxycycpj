@@ -1,0 +1,32 @@
+.empty-container {
+  text-align: center;
+  padding: 3rem;
+  color: #475569;
+}
+
+.icon {
+  font-size: 60px;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-bottom: 1.5rem;
+  color: #64748b;
+}
+
+button {
+  padding: 8px 16px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2563eb;
+}

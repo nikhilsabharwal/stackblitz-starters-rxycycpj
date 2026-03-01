@@ -1,0 +1,63 @@
+
+<div class="container">
+
+  <h2>Checkout</h2>
+
+  <div class="layout">
+
+    <!-- FORM -->
+    <form [formGroup]="checkoutForm" (ngSubmit)="submitOrder()">
+
+      <label>
+        Full Name
+        <input type="text" formControlName="fullName" />
+      </label>
+
+      <label>
+        Email
+        <input type="email" formControlName="email" />
+      </label>
+
+      <label>
+        Address
+        <input type="text" formControlName="address" />
+      </label>
+
+      <label>
+        City
+        <input type="text" formControlName="city" />
+      </label>
+
+      <label>
+        ZIP Code
+        <input type="text" formControlName="zip" />
+      </label>
+
+      <label>
+        Payment Method
+        <select formControlName="paymentMethod">
+          <option value="cod">Cash on Delivery</option>
+          <option value="card">Credit Card</option>
+        </select>
+      </label>
+
+      <button type="submit">Place Order</button>
+
+    </form>
+
+    <!-- ORDER SUMMARY -->
+    <div class="summary">
+      <h3>Order Summary</h3>
+
+      <div *ngFor="let item of items()">
+        {{ item.title }} x {{ item.quantity }}
+        <span>₹ {{ item.price * item.quantity }}</span>
+      </div>
+
+      <hr>
+      <h4>Total: ₹ {{ total() }}</h4>
+    </div>
+
+  </div>
+
+</div>

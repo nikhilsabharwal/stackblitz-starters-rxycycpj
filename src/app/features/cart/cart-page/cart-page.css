@@ -1,0 +1,20 @@
+.container {
+  padding: 2rem;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid #ddd;
+  padding: 1rem 0;
+}
+
+.details {
+  flex: 1;
+}
+
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+}

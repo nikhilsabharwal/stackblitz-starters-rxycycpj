@@ -1,0 +1,23 @@
+<p>header works!</p>
+<header class="navbar">
+
+  <div class="logo">
+    <a routerLink="/products">
+      🛍 QuickShop
+    </a>
+  </div>
+
+  <nav>
+    <a routerLink="/products" routerLinkActive="active">
+      Products
+    </a>
+
+    <a routerLink="/cart" class="cart-link" routerLinkActive="active">
+      🛒 Cart
+      <span *ngIf="itemCount() > 0" class="badge">
+        {{ itemCount() }}
+      </span>
+    </a>
+  </nav>
+
+</header>

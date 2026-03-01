@@ -1,0 +1,24 @@
+<div class="card">
+
+  <!-- Clickable Product Area -->
+  <div
+    class="product-info"
+    [routerLink]="['/products', product.id]"
+  >
+    <img [src]="product.image" alt="{{ product.title }}" />
+    <h3>{{ product.title }}</h3>
+    <p>₹ {{ product.price }}</p>
+  </div>
+
+  <!-- Action Buttons -->
+  <div class="actions">
+    <button (click)="addToCart($event)">
+      Add to Cart
+    </button>
+
+    <!-- <button routerLink="/cart">
+      Go to Cart
+    </button> -->
+  </div>
+
+</div>
